@@ -22,7 +22,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Run slopless
-        uses: fabriziosalmi/slopless@46b53d641204290c8cef061b76b225dba912ff8a # v1.18.1
+        uses: fabriziosalmi/slopless@ac592ee0b0911c3071faf36871284dc487089886 # v1.18.2
         with:
           patterns: "cmd/**/*.go internal/**/*.go *.md"
           format: sarif
